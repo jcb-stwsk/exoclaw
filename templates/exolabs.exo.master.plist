@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>exolabs.exo</string>
+    <key>Comment</key>
+    <string>exo distributed inference — MASTER</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ProgramArguments</key>
+    <array>
+      <string>__EXO_BIN__</string>
+      <string>--force-master</string>
+      <string>--api-port</string>
+      <string>__API_PORT__</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__HOME__</string>
+    <key>StandardOutPath</key>
+    <string>__HOME__/.exo/launchd-stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/.exo/launchd-stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>HOME</key>
+      <string>__HOME__</string>
+      <key>PATH</key>
+      <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+      <key>EXO_LIBP2P_NAMESPACE</key>
+      <string>__NAMESPACE__</string>
+    </dict>
+  </dict>
+</plist>
